@@ -19,7 +19,7 @@ nav_emoji: "📊"
 
 ## Points
 
-Your **points** in a reign are the damage you dealt (bleeds and detonations included), shrinking a little every round. **The final blow adds 200 points.** The **Attack Score Board** ranks the attackers by points (and shows their damage), ten a page (**Next**, **Previous**): that's the order of the draw for the next Crown and of the top-three RUNES shares. Two attackers with the same points rank in the order they reached them: whoever got there first is ahead (a bleed's or a detonation's damage in the minute's round counts as reaching them then).
+Your **points** in a reign are the damage you dealt (bleeds and detonations included), shrinking a little every round. A hit, a bleed's tick or a detonation counts its whole damage, as its message shows it, also when the Crown had less health left: 100 damage on a Crown with 50 health is 100 points. **The final blow adds 200 points.** The **Attack Score Board** ranks the attackers by points (and shows their damage), ten a page (**Next**, **Previous**): that's the order of the draw for the next Crown and of the top-three RUNES shares. Two attackers with the same points rank in the order they reached them: whoever got there first is ahead (a bleed's or a detonation's damage in the minute's round counts as reaching them then).
 
 ## The end of a reign
 

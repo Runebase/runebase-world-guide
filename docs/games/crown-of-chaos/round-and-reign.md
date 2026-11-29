@@ -40,7 +40,7 @@ When an attack or a round's bleed brings the Crown to 0:
 
 ## A Crown who leaves the server
 
-A Crown who leaves the server **loses the reign without any reward**: until the next round, attacks on them are refused (nothing is spent); then the round ends the reign, the next Crown is drawn from the attackers still in the server (with none of them still here, among the server's players, as above), and the pool stays for the next reign. A Crown who is banned from the bot loses the reign the same way (the channel says the Crown "can no longer play").
+A Crown who leaves the server **loses the reign without any reward**: until the next round, attacks on them are refused (nothing is spent); then the round ends the reign, the next Crown is drawn from the attackers still in the server (when every one of them missed, 0 points each, one of them is picked at random, and the draw's post says nobody had points; with none of them still here, among the server's players, as above), and the pool stays for the next reign. A Crown who is banned from the bot loses the reign the same way (the channel says the Crown "can no longer play").
 
 ## The pool
 

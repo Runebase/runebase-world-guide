@@ -14,7 +14,7 @@ Quests are long-running goals behind almost everything you do: a vote, a fishing
 
 Every quest exists twice, and what you do counts toward both:
 
-- **Normal Repeatable:** the same goal and the same rewards at every level. Some rewards are certain, others have a chance (the tables below).
+- **Normal Repeatable:** the same goal and the same rewards at every level. Some rewards are certain, others have a chance (the tables below). A recipe's cooking quest (Cooking - <dish>) has no certain reward: about half its levels drop nothing, and their box says "(No item drops)" under the experience they paid.
 - **Progressive Repeatable:** every level asks more and pays more. The goal grows by 60% of the first level's goal a level and the experience and rewards by 40% (Runes Pattern and the Crown of Chaos quests: 50% and 30%). Every reward is certain. Level 10 of Vote asks 128 votes.
 
 ## Completing a quest

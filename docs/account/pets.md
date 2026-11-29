@@ -45,7 +45,7 @@ Each action moves the pet's stats (hunger, energy, happiness, hygiene, sickness)
 | Legendary | 3 credits | 30 credits | 9 credits |
 | Mythical | 3.5 credits | 35 credits | 10 credits |
 
-If the bot's database has a problem while you care for your pet or put it in the [kennel](#the-kennel), nothing is used or changed and the screen says so: try again.
+If the bot's database has a problem while you care for your pet or put it in the [kennel](#the-kennel), nothing is used or changed and the screen says so: try again. Every pet button is answered at once, even when the bot is busy, and the pet menu then shows what it did (before the update a busy moment could show "This interaction failed" while the care went through, and pressing again could spend a second item).
 
 ## Awake and asleep
 

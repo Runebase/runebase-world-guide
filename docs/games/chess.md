@@ -31,6 +31,8 @@ If the engine doesn't answer in time (its thinking time and 5 seconds more), it 
 
 A move clicked twice at once, or from two devices, is played once with the bot's answer; the other click shows "The board changed: here it is now. That move wasn't played." with the board as it is now. While the bot thinks (up to 25 seconds on hard), other players' games go on and anyone can start a new one.
 
+A game you start as black (or the random side makes you black) opens with the bot's first move: your board comes once the bot has moved (up to 25 seconds on hard), and meanwhile other players can start theirs. A start that can't go ahead yet (your last game unfinished, or too soon after it: see below) says so at once, without waiting for anyone else's game.
+
 **Forfeit** asks first (**Cancel** keeps playing); a forfeited game is a loss.
 
 - **Only a win pays:** experience, credits and maybe scrap (table below), and chess points on the leaderboards:

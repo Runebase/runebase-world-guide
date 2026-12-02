@@ -31,6 +31,7 @@ When an attack or a round's bleed brings the Crown to 0:
 4. **Experience:** the old Crown gets 0.85 × its points, rounded half up (a 10-point reign: 9), at most **8,999**; a <span class="gi-m">![](../../assets/icons/emoji/quest.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[quest](../../account/quests.md)</span> completed in the same round (Points Earned) pays its experience on top (a 1,000-point reign: 850 + the quest's 65; an 11,000-point reign: 8,999 + 65).
 5. The Crown role moves to the new Crown, who starts with a seizure bubble. In a server without a Crown role (none set, or it was deleted), the reign ends and the next one starts all the same, only without the role; the server's admins are told.
 
+- The end result's **Total Damage Received** is all the damage on the reign's Attack Score Board (hits, bleeds' ticks and detonations alike), and the new Crown's post says the **Total Damage Done** by them in that reign, counted the same way: a hit of 950 and a bleed's tick of 100 that ends the reign show 1050.
 - Two final blows at the same moment (a round and an attack, two attackers, a double click) end the reign once and pay the pool once. An attack and the minute's round at the same moment both count, one after the other.
 - A restart of the bot in the middle of a round: the round counts entirely or not at all, and the next minute's round counts once.
 - A Crown who is still in the server keeps the reign even if the bot briefly thinks otherwise: only a Crown Discord confirms as gone loses it.

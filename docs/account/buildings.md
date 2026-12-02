@@ -263,7 +263,7 @@ Keys, <span class="gi-m">![](../assets/icons/item/mystery-card.webp){ .gi .gi-me
 
 The Iron Bank keeps credits for you and pays interest on them.
 
-1. **Deposit** credits, up to what your level can store.
+1. **Deposit** credits, up to what your level can store (a deposit of your whole wallet, or one that fills the bank exactly to what it stores, goes in).
 2. Every night it adds **0.25%** of what's stored to its pool, rounded down to 0.00000001 credits (123.45679099 stored earn 0.30864197 a night; less than 0.000004 stored earns nothing), up to the pool's size. Its screen shows what's stored, the next night's interest and the pool, exactly as the bank holds them; when the pool is full it says that nothing is added until you collect, and when the pool has less room than a night's interest, how much the next night adds. **Collect** the pool for a few <span class="gi-m">![](../assets/icons/item/metal-scrap.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Metal Scrap](../items/materials/scrap.md#metal-scrap)</span>.
 3. To take your credits out, **Unbound** them first. After the unbounding period you **Withdraw** them. Nothing is earned while they unbound (what's already in the pool can still be collected).
 

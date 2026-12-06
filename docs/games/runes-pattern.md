@@ -11,7 +11,7 @@ nav_emoji: "🃏"
 
 A game for the whole server in the Runes Pattern channel. A word appears in the channel every 20 seconds; click the ones on your card to mark them.
 
-- A word that isn't on your card is a penalty: it costs you one marking.
+- A word that isn't on your card is a penalty: it costs you one marking, picked at random among the words you marked, never the free centre (with only the centre marked it costs nothing). The answer names the word you lost.
 - The word that completes **the day's current challenge** (a pattern on the card) wins the game: the winner uses **one <span class="gi-m">![](../assets/icons/item/runes-pattern-card.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Runes Pattern Card](../items/keys-and-cards/cards-and-relics.md#runes-pattern-card)</span>** and is paid once (experience and a prize roll), and a new game starts. When two players click the winning word at the same moment, there is one winner.
 - A win pays **50 experience** and one roll of the prize table below. The day has **5 challenges**:
     - the **day's 3rd challenge pays 150** experience, gives the **Pattern Riddler** role for 2 days, and counts the day toward the week's challenge;

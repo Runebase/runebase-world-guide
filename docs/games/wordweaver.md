@@ -14,11 +14,11 @@ Guess a hidden word of 5 to 8 letters. WordWeaver has its own leaderboards (all-
 **Where:** `/start` → **Activities** → **WordWeaver**.
 
 1. **Get new word** deals the word.
-2. **Guess Word** opens a box to type your guess. You have **six guesses**: after the sixth wrong one the game is over and pays nothing, and a seventh is refused. A word that doesn't exist is refused and doesn't cost a guess.
+2. **Guess Word** opens a box to type your guess. You have **six guesses**: after the sixth wrong one the game is over and pays nothing, and a seventh is refused. A word that doesn't exist is refused and doesn't cost a guess, and so is one with more or fewer letters than the hidden word (even one letter short): the screen says how many letters it needs.
 3. Solving the word pays **20 experience**, a prize from the table below and one point on the WordWeaver leaderboards. It pays once; an old Guess button pays nothing. A Guess button of another word (an older screen's, after a new word was dealt) guesses nothing and says "That Guess button is for another WordWeaver game: guess on your current word."
 4. Each solved word counts 1 toward the **WordWeaver - Solved** [quest](../account/quests.md#every-quest) (a wrong guess counts nothing). A solve that completes it shows the quest's rewards with the word's and pays them once, the quest's experience on top of the 20.
 
-A new word comes **4 hours** after your last one was dealt.
+A new word comes **4 hours** after your last one was dealt: at exactly that moment, not a second before. Each word has 5, 6, 7 or 8 letters.
 
 The prize table is without utilities: a <span class="gi-m">🪓&nbsp;[Wood Axe](expeditions.md#utilities-wood-axe-skinning-knife-mining-pick)</span>, <span class="gi-m">🔪&nbsp;[Skinning Knife](expeditions.md#utilities-wood-axe-skinning-knife-mining-pick)</span> or <span class="gi-m">⛏️&nbsp;[Mining Pick](expeditions.md#utilities-wood-axe-skinning-knife-mining-pick)</span> raises its scrap's row, 0.05 points a level (a Wood Axe at level 20: <span class="gi-m">![](../assets/icons/item/wood-scrap.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Wood Scrap](../items/materials/scrap.md#wood-scrap)</span> 26%). The rows add up to 95.5%, so together your utilities can add 4.5 points before the last row, Wood Scrap, reaches 100%; past that, raising one scrap takes from Wood Scrap.
 

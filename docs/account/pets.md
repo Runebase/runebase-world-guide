@@ -34,7 +34,7 @@ Tokens also drop from many activities (fishing, hunting, expeditions, heists, ch
 | Cure | one Pet Cure of the pet's rarity | |
 | Play | nothing | |
 
-Each action moves the pet's stats (hunger, energy, happiness, hygiene, sickness) by that pet's own table, and gives **the pet 1 experience**, unless the action hits a bad condition (playing with a dirty pet, for example): then no experience. Pet items are sold in the pet menu and the store:
+Each action moves the pet's stats (hunger, energy, happiness, hygiene, sickness) by that pet's own table, and gives **the pet 1 experience**, unless the action hits a bad condition (playing with a dirty pet, for example): then no experience. A condition is exact: "hygiene below 10" doesn't hold at 10 (a Cat played with at hygiene 10 is clean, at 9.99 dirty), and the minute's "sickness at least 30" does hold at 30. Pet items are sold in the pet menu and the store:
 
 | Rarity | Pet Food | Pet Cure | Pet Wash Kit |
 |---|---|---|---|

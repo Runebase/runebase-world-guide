@@ -27,7 +27,7 @@ nav_icon: "assets/icons/skill/paladin/holy-shield.webp"
 
 ## Checked in play
 
-- For its rounds (10 at rank 1, 105 at rank 20): +25% armor (+500%), +15% block (+34%) and its smite damage on Smite (+3-6, +41-101). Without a shield it falls away.
+- For its rounds (10 at rank 1, 105 at rank 20): +25% armor (+500%), +15% block (+34%) and its smite damage on Smite (+3-6, +41-101). The class's own shields (Targe, Rondache, …) count like any shield. Without one it falls away.
 
 ## Rank by rank
 

@@ -47,6 +47,8 @@ A button acts on what it was posted for: a pile, a <span class="gi-m">🗿&nbsp;
 
 The bot's operator can switch a server off. There, the bot answers everything with a private "The bot is switched off in this server" and does nothing: buttons on older messages (piles, the store, the <span class="gi-m">![](../assets/icons/building/iron-bank.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Iron Bank](buildings.md#the-iron-bank)</span>, Withdraw), menus and commands alike, a form or a pile's captcha you opened before and send after, and chatting counts nothing; a vote for that server (Discadia) pays nothing either, and your <span class="gi-m">🐾&nbsp;[pets](pets.md)</span> there are paused until it's back. No new pile appears there, also one that was about to. Your account there stays as it is, and it's yours again, as it was, when the server is switched on.
 
+The operator can also **ban a server** from the bot. There, every command and click is refused with the ban and its reason, only to you, and nothing you do there earns anything: chatting, memes, bumps, votes, invites (their reward waits until the ban is lifted) and your <span class="gi-m">🐾&nbsp;[pets](pets.md)</span>' points pay nothing, and no pile, key, Jotnar giant or Runes Pattern word appears there (one already up ends as usual). Your other realms are untouched. Once the ban is lifted it all comes back at once, your account there as it was. A banned **channel** is different: only the bot's commands are refused in it, and chatting there counts as anywhere.
+
 ## A server that hasn't set everything up
 
 Each server's admins choose its channels and roles with `/config`. One that hasn't set them all plays as usual; only what that channel or role is for is left out:

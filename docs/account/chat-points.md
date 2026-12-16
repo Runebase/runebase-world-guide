@@ -31,7 +31,7 @@ The prize table is without utilities (a <span class="gi-m">🪓&nbsp;[Wood Axe](
 | ![Metal Scrap](../assets/icons/item/metal-scrap.webp){ .gi .gi-inline width="24" height="24" loading="lazy" } 1 [Metal Scrap](../items/materials/scrap.md#metal-scrap) | 20% |
 | ![Wood Scrap](../assets/icons/item/wood-scrap.webp){ .gi .gi-inline width="24" height="24" loading="lazy" } 1 [Wood Scrap](../items/materials/scrap.md#wood-scrap) | 20% |
 
-A player banned from the bot earns no chat points (and so no prize or role from them) while banned.
+A player banned from the bot earns no chat points (and so no prize or role from them) while banned. Nor does anyone in a server banned from the bot: chatting there counts nothing (no chat point, no 12-hour round, no prize, no role) until the ban is lifted, and counts again from the next message after it. A channel banned from the bot is only a channel where the bot's commands are refused: chatting there counts as anywhere.
 
 ## Spam control
 

@@ -29,7 +29,7 @@ nav_icon: "assets/icons/skill/paladin/smite.webp"
 
 ## Checked in play
 
-- A blow with your shield's damage +30% (+600% at rank 20), with its stun chance (5%, 72%), for its mana. Without a shield its button makes the regular attack, for free.
+- A blow with your shield's damage +30% (+600% at rank 20), with its stun chance (5%, 72%), for its mana; the class's own shields (Targe, Rondache, …) count too. Without a shield its button makes the regular attack, for free.
 
 ## Rank by rank
 

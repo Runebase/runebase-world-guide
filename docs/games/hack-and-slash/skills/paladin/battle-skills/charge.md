@@ -28,7 +28,7 @@ nav_icon: "assets/icons/skill/paladin/charge.webp"
 
 ## Checked in play
 
-- The monster it hits takes your shield's blow and the explosion, each through its armor; its neighbours take the explosion (+100% damage at rank 1, +860% at rank 20). Without a shield its button makes the regular attack, for free.
+- The monster it hits takes your shield's blow and the explosion, each through its armor; its neighbours take the explosion (+100% damage at rank 1, +860% at rank 20); the class's own shields count too. Without a shield its button makes the regular attack, for free.
 
 ## Rank by rank
 

@@ -26,6 +26,7 @@ nav_icon: "assets/icons/skill/paladin/holy-freeze.webp"
 ## Checked in play
 
 - After every round each monster has its freeze chance (10% at rank 1, 48% at rank 20): a frozen monster misses its next turn.
+- In the Arena, after each of your moves your opponent and each of their minions has the same chance: frozen, your opponent loses their next move, which plays by itself right after yours (only their minions act), so the turn is yours again; the move after that is theirs.
 
 ## Rank by rank
 

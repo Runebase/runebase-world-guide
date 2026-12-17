@@ -26,7 +26,7 @@ nav_icon: "assets/icons/skill/paladin/sacrifice.webp"
 
 ## Checked in play
 
-- Its hit gets +180% damage and +20% attack rating at rank 1 (+560% and +400% at rank 20), and a hit that lands costs its % of your maximum health (7%, 1.02%); a miss costs nothing; no mana.
+- Its hit gets +180% damage and +20% attack rating at rank 1 (+560% and +400% at rank 20), and a hit that lands costs its % of your maximum health (7%, 1.02%); a miss costs nothing; no mana. In the Arena too.
 
 ## Rank by rank
 

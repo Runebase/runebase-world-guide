@@ -27,6 +27,7 @@ nav_icon: "assets/icons/skill/paladin/cleansing.webp"
 ## Checked in play
 
 - Rank 1 removes your debuffs and heals 5%, for 3 mana.
+- In the Arena too: it takes your and your minions' debuffs off as it heals.
 
 ## Rank by rank
 

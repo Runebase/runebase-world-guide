@@ -9,7 +9,7 @@ nav_emoji: "🏆"
 **Where to play:** Discord
 { .where-to-play }
 
-Your heist score is: **5 per energy used + 1.25 × experience gained (rounded) − experience lost + 3 per hit taken.** The energy counts even when it was recovered; a blocked hit counts nothing. The ladder counts each heist's full amounts: a defender with less experience than the heist takes still has the full loss on the ladder. The score is worked out from your month's totals, so one heist can add a point less than the one before: three raids of 11 score 19, 19 and 18 (56 in all).
+Your heist score is: **5 per energy used + 1.25 × experience gained (rounded) − experience lost + 3 per hit taken.** The energy counts even when it was recovered; a blocked hit counts nothing. The ladder counts each heist's full amounts: a defender with less experience than the heist takes still has the full loss on the ladder. The score is worked out from your month's totals, so one heist can add a point less than the one before: three raids of 11 score 19, 19 and 18 (56 in all). A heist counts on the month (UTC) in which it goes through: one sent in a month's last second that goes through after midnight counts on the new month's ladder.
 
 On a tie, the player whose ladder entry changed least recently ranks first; any heist on you changes it, also a blocked one. The clans' ladder breaks a tie the same way: the clan whose month changed least recently ranks first (and takes the higher clan prize).
 

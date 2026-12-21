@@ -36,7 +36,7 @@ A registration the bot was stopped in the middle of (a restart) is there or it i
 
 ## A point every 8 hours
 
-At **00:00, 08:00 and 16:00 UTC** every verified super staker gets a **cycle**, and a **point** if it produced a block in the last 8 hours. Your score is your points out of your cycles. **Each cycle counts once:** should the cycle ever run twice within the same 8 hours, the second run counts nothing and posts nothing.
+At **00:00, 08:00 and 16:00 UTC** every verified super staker gets a **cycle**, and a **point** if it produced a block in the last 8 hours. Your score is your points out of your cycles. **Each cycle counts once:** should the cycle ever run twice within the same 8 hours, the second run counts nothing and posts nothing. **A restart at a cycle's time** (the bot stopping just before 00:00, 08:00 or 16:00 and back just after) doesn't cost it: the bot counts that cycle once as soon as it's back, a few minutes late; only after a crash, or when it was down past the next cycle too, is a cycle missed (the latest one is counted).
 
 The results are posted in the server's experience channel: who earned a point, who failed to produce a block in the past 8 hours, and who got or lost the role.
 

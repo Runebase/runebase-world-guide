@@ -28,6 +28,7 @@ nav_icon: "assets/icons/skill/necromancer/fire-golem.webp"
 ## Checked in play
 
 - A golem of 1,013 health for 6 rounds (3,236 for 44 at rank 20) burns a monster with its fire damage every round: 52-128 at rank 1, 527-603 at rank 20.
+- One golem at a time, whatever its kind: a new one takes the old one's place.
 
 ## Rank by rank
 

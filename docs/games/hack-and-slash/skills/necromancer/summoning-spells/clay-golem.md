@@ -28,6 +28,7 @@ nav_icon: "assets/icons/skill/necromancer/clay-golem.webp"
 ## Checked in play
 
 - Rank 1 summons a golem of 275 health for 10 rounds; it fights at your side.
+- One golem at a time, whatever its kind: a new one takes the old one's place.
 
 ## Rank by rank
 

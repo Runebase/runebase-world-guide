@@ -29,6 +29,7 @@ nav_icon: "assets/icons/skill/necromancer/blood-golem.webp"
 ## Checked in play
 
 - A golem of 637 health for 6 rounds (3,240 for 44 at rank 20) hits with its physical damage (12-33, 145-318, plus your damage bonus) and its life steal (25%, 44%): half of what it steals heals the golem, half heals you.
+- One golem at a time, whatever its kind: a new one takes the old one's place.
 
 ## Rank by rank
 

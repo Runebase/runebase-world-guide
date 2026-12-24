@@ -28,6 +28,7 @@ nav_icon: "assets/icons/skill/necromancer/iron-golem.webp"
 ## Checked in play
 
 - At rank 20 the golem has your armor +380%.
+- One golem at a time, whatever its kind: a new one takes the old one's place.
 
 ## Rank by rank
 

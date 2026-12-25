@@ -28,7 +28,7 @@ nav_icon: "assets/icons/skill/druid/summon-grizzly.webp"
 
 ## Checked in play
 
-- A grizzly with 1,500 health (4,350 at rank 20) whose blows of 25-40 physical (215-458), with your strength bonus, stun at 5% (24%), for 15 rounds (72). 2 mana.
+- A grizzly with 1,500 health (4,350 at rank 20) whose blows of 25-40 physical (215-458), with your strength bonus, stun at 5% (24%), for 15 rounds (72). One grizzly at a time: a new one takes the old one's place. 2 mana.
 
 ## Rank by rank
 

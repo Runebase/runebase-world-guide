@@ -28,7 +28,7 @@ nav_icon: "assets/icons/skill/druid/poison-creeper.webp"
 
 ## Checked in play
 
-- A vine with 50 health (1,000 at rank 20) for 15 rounds (72); each round it poisons a monster: 2-4 a round (40-80) for 3 rounds. 2 mana.
+- A vine with 50 health (1,000 at rank 20) for 15 rounds (72); each round it poisons a monster: 2-4 a round (40-80) for 3 rounds. One vine at a time: a new one takes the old one's place. 2 mana.
 
 ## Rank by rank
 

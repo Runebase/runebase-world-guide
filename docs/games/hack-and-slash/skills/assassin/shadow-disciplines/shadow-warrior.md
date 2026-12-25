@@ -27,6 +27,7 @@ nav_icon: "assets/icons/skill/assassin/shadow-warrior.webp"
 
 ## Checked in play
 
+- A shadow of 376 health for 6 rounds (1,421 for 44 at rank 20) that repeats your attack every round after the one it's cast in. It resists fire, cold, lightning, poison and magic by your level, 75% at most.
 - At rank 20 the Shadow Warrior has your armor +228%.
 
 ## Rank by rank

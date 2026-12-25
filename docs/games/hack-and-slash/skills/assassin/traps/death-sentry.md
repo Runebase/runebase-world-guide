@@ -27,7 +27,7 @@ nav_icon: "assets/icons/skill/assassin/death-sentry.webp"
 
 ## Checked in play
 
-- A trap that casts chain lightning each round for 4 rounds (42), the round it's set included: 1-56 lightning (1-531 at rank 20) on 2 monsters (8), every round it stands. 2 mana.
+- A trap that casts chain lightning each round for 4 rounds (42), the round it's set included: 1-56 lightning (1-531 at rank 20) on 2 monsters (8), every round it stands. One of its kind at a time (a new one takes the old one's place), beside your traps of other kinds. 2 mana.
 
 ## Rank by rank
 

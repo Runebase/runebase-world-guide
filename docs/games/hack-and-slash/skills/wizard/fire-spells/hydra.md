@@ -27,7 +27,7 @@ nav_icon: "assets/icons/skill/wizard/hydra.webp"
 
 ## Checked in play
 
-- A Hydra no monster can attack casts its fire bolt at a monster every round of its rounds, from the round you summon it: 14-19 fire for 10 rounds at rank 1, 128-171 for 29 at rank 20 (with the fire tree's bonus).
+- A Hydra no monster can attack casts its fire bolt at a monster every round of its rounds, from the round you summon it: 14-19 fire for 10 rounds at rank 1, 128-171 for 29 at rank 20 (with the fire tree's bonus). One Hydra at a time: a new one takes the old one's place.
 
 ## Rank by rank
 

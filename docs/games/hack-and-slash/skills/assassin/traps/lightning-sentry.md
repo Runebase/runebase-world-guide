@@ -27,7 +27,7 @@ nav_icon: "assets/icons/skill/assassin/lightning-sentry.webp"
 
 ## Checked in play
 
-- A trap that strikes one monster with 1-24 lightning (1-309 at rank 20) each round for 4 rounds (42), the round it's set included. 2 mana.
+- A trap that strikes one monster with 1-24 lightning (1-309 at rank 20) each round for 4 rounds (42), the round it's set included. One of its kind at a time (a new one takes the old one's place), beside your traps of other kinds. 2 mana.
 
 ## Rank by rank
 

@@ -27,7 +27,7 @@ nav_icon: "assets/icons/skill/assassin/charged-bolt-sentry.webp"
 
 ## Checked in play
 
-- A trap that strikes every monster with 1-7 lightning (1-121 at rank 20) each round for 4 rounds (42), the round it's set included; the monsters can't attack it. 2 mana.
+- A trap that strikes every monster with 1-7 lightning (1-121 at rank 20) each round for 4 rounds (42), the round it's set included; the monsters can't attack it. One of its kind at a time (a new one takes the old one's place), beside your traps of other kinds. 2 mana.
 
 ## Rank by rank
 

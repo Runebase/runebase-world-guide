@@ -27,6 +27,7 @@ nav_icon: "assets/icons/skill/necromancer/iron-golem.webp"
 
 ## Checked in play
 
+- It hits a monster with its physical damage every round, plus your damage bonus.
 - At rank 20 the golem has your armor +380%.
 - One golem at a time, whatever its kind: a new one takes the old one's place.
 

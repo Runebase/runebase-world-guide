@@ -28,7 +28,7 @@ nav_icon: "assets/icons/skill/assassin/wake-of-inferno.webp"
 
 ## Checked in play
 
-- A trap that sets a monster on fire each round for 4 rounds (42), the round it's set included: a burn of 12-30 (221-239 at rank 20) for 3 rounds. 2 mana.
+- A trap that sets a monster on fire each round for 4 rounds (42), the round it's set included: a burn of 12-30 (221-239 at rank 20) for 3 rounds. One of its kind at a time (a new one takes the old one's place), beside your traps of other kinds. 2 mana.
 
 ## Rank by rank
 

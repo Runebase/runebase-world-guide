@@ -27,7 +27,7 @@ nav_icon: "assets/icons/skill/assassin/wake-of-fire.webp"
 
 ## Checked in play
 
-- A trap that throws a fire bomb of 5-10 (81-105 at rank 20) at a monster each round, exploding on the monsters next to it, for 4 rounds (42), the round it's set included. 2 mana.
+- A trap that throws a fire bomb of 5-10 (81-105 at rank 20) at a monster each round, exploding on the monsters next to it, for 4 rounds (42), the round it's set included. One of its kind at a time (a new one takes the old one's place), beside your traps of other kinds. 2 mana.
 
 ## Rank by rank
 

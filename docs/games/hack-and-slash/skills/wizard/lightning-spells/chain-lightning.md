@@ -22,7 +22,7 @@ nav_icon: "assets/icons/skill/wizard/chain-lightning.webp"
 
 ## How it works
 
-- "targets N" hits N times, hopping between the monsters.
+- "targets N" hits N times, hopping between the monsters. It needs another one standing to hop to: one alone, a lone giant too, is hit once.
 - Its lightning damage never misses: only physical attacks roll to hit.
 - It costs its mana once, when used. Without enough mana, or without the weapon or shape it needs, its button says **Attack** and makes the regular attack instead, for free.
 

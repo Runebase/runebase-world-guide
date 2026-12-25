@@ -26,6 +26,7 @@ nav_icon: "assets/icons/skill/paladin/fanaticism.webp"
 ## Checked in play
 
 - Your attacks that aren't spells have its pierce chance to hit the next monster too: 3% at rank 1, 41% at rank 20.
+- Your minions' attacks get it too, in quick battles and in the Arena.
 
 ## Rank by rank
 

@@ -28,6 +28,7 @@ nav_icon: "assets/icons/skill/wizard/chilling-armor.webp"
 ## Checked in play
 
 - It strikes back with your Ice Blast, at Ice Blast's own rank and freeze chance.
+- In the Arena too: every blow at you, near or far, has its chance (25% at rank 1, 82% at rank 20) to be answered with that Ice Blast, on the player or the minion who struck. The one it freezes loses their next move.
 
 ## Rank by rank
 

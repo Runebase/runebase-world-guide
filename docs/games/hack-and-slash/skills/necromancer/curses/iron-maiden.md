@@ -28,6 +28,7 @@ nav_icon: "assets/icons/skill/necromancer/iron-maiden.webp"
 ## Checked in play
 
 - A cursed monster whose physical hit on you lands takes its % of that damage back (100% at rank 1, 290% at rank 20), through its armor like any physical damage. The reflection rolls to hit with your attack rating: it can miss or be blocked.
+- In the Arena too: your cursed opponent and their minions take it for every physical blow, thrown and shot too, that lands on you or on a minion of yours.
 
 ## Rank by rank
 

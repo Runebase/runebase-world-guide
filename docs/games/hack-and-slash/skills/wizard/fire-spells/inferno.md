@@ -30,6 +30,7 @@ nav_icon: "assets/icons/skill/wizard/inferno.webp"
 ## Checked in play
 
 - Rank 1 (burn 13-25, rounds 4) ticks 4 times.
+- Fire Mastery and the fire tree's bonus count for its burn, as for a Fire Bolt's hit: at rank 20 with Fire Mastery 20 it burns for 944-987 a round, where its own numbers say 260-272.
 
 ## Rank by rank
 

@@ -27,7 +27,7 @@ nav_icon: "assets/icons/skill/assassin/mind-blast.webp"
 
 ## Checked in play
 
-- Every monster is confused for 6 rounds (44 at rank 20): each turn, 5% of the time (24%), a confused monster attacks another monster instead of you. 2 mana, 40 at rank 20.
+- Every monster is confused for 6 rounds (44 at rank 20): each turn, 5% of the time (24%), a confused monster attacks another monster instead of you. 2 mana, 40 at rank 20. In the Arena your opponent and all their minions are confused: an attack of theirs then goes at one of their own minions, when another stands.
 
 ## Rank by rank
 

@@ -27,7 +27,7 @@ nav_icon: "assets/icons/skill/druid/cyclone-armor.webp"
 
 ## Checked in play
 
-- For 15 rounds (72 at rank 20), or until its shield is used up: it absorbs 35 magical damage (320), and strikes every melee attacker, landed or not, with 10-15 physical (143-224). 2 mana.
+- For 15 rounds (72 at rank 20), or until its shield is used up: it absorbs 35 magical damage (320), and strikes every melee attacker, landed or not, with 10-15 physical (143-224). 2 mana. The same in the Arena, for your opponent and their minions.
 
 ## Rank by rank
 

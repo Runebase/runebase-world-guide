@@ -28,6 +28,7 @@ nav_icon: "assets/icons/skill/wizard/shiver-armor.webp"
 ## Checked in play
 
 - For its rounds: +15% armor (+129% at rank 20), and a monster that attacks you in melee takes its cold damage (4-10, 80-200) with its freeze chance (5%, 9%): frozen, it misses its next attack at rank 1 (its next 5 at rank 20). A critical counter deals +75%.
+- In the Arena too: a player or a minion who strikes at you from close by takes it, and one it freezes loses their next move (at rank 20 their next 2).
 
 ## Rank by rank
 

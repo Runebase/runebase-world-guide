@@ -25,7 +25,7 @@ nav_icon: "assets/icons/skill/druid/spirit-of-barbs.webp"
 
 ## Checked in play
 
-- While your Oak Sage stands your physical damage is +5% (+100% at rank 20), counted once.
+- While your Oak Sage stands your physical damage is +5% (+100% at rank 20), counted once a round, for your other minions too.
 
 ## Rank by rank
 

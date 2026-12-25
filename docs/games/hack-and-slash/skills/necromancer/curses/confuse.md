@@ -28,6 +28,7 @@ nav_icon: "assets/icons/skill/necromancer/confuse.webp"
 ## Checked in play
 
 - Every round of the curse, each cursed monster has its chance to attack another monster instead: 10% at rank 1, 48% at rank 20.
+- In the Arena your cursed opponent's attack has that chance to go at one of their own minions, and it always lands there; a cursed minion's goes at another minion of its side. With none standing it goes where it was aimed. Buffs, curses, heals and summons aren't touched.
 
 ## Rank by rank
 

@@ -27,7 +27,7 @@ nav_icon: "assets/icons/skill/assassin/blade-shield.webp"
 
 ## Checked in play
 
-- For 15 rounds (72 at rank 20) every melee attack on you, landed or not, is struck back with 1-30 physical (58-315), and your defense is 1% higher (20%); missiles aren't struck back. 2 mana.
+- For 15 rounds (72 at rank 20) every melee attack on you, landed or not, is struck back with 1-30 physical (58-315), and your defense is 1% higher (20%); missiles aren't struck back. 2 mana. The same in the Arena, for your opponent and their minions.
 
 ## Rank by rank
 

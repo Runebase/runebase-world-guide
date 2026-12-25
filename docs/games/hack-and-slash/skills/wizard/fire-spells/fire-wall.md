@@ -28,7 +28,8 @@ nav_icon: "assets/icons/skill/wizard/fire-wall.webp"
 
 ## Checked in play
 
-- Rank 1 burns every monster 10-12 a round.
+- Rank 1 burns every monster 11-13 a round: its own 10-12 and the fire tree's bonus of the two skills it needs first.
+- Fire Mastery and the fire tree's bonus count for its burn: at rank 20 with Fire Mastery 20 it burns for 675-753 a round, where its own numbers say 181-202.
 
 ## Rank by rank
 

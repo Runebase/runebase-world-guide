@@ -28,6 +28,7 @@ nav_icon: "assets/icons/skill/wizard/energy-shield.webp"
 ## Checked in play
 
 - For its rounds, its share of every monster hit on you comes off your mana instead of your health: 20% for 10 rounds at rank 1, 100% for 48 at rank 20.
+- In the Arena too, for every blow of your opponent and their minions, an explosion and a strike back as well. What your mana can't pay comes off your health; burns, poisons and reflections always do.
 
 ## Rank by rank
 

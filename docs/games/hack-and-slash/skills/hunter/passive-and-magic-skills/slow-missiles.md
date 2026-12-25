@@ -27,7 +27,7 @@ nav_icon: "assets/icons/skill/hunter/slow-missiles.webp"
 
 ## Checked in play
 
-- For 6 rounds (44 at rank 20) missiles (a ranged attack, like a Flamecaster's Fire Bolt) hit you 5% less (43%); melee hits are unchanged. 2 mana.
+- For 6 rounds (44 at rank 20) missiles (a ranged attack, like a Flamecaster's Fire Bolt) hit you 5% less (43%); melee hits are unchanged. 2 mana. In the Arena every arrow, throw and bolt does that much less, whatever its damage type.
 
 ## Rank by rank
 

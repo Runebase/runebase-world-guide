@@ -28,6 +28,7 @@ nav_icon: "assets/icons/skill/necromancer/attract.webp"
 ## Checked in play
 
 - Monsters attack one of your minions 40% of the time; cursed, 40% plus its %: 41% at rank 1, 60% at rank 20.
+- In the Arena an attack aimed at you goes at one of your minions at its % alone: 1% at rank 1, 20% at rank 20. An attack on everyone still hits everyone.
 
 ## Rank by rank
 

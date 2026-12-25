@@ -27,6 +27,7 @@ nav_icon: "assets/icons/skill/paladin/might.webp"
 
 - Rank 1 selected: +20% physical damage, in the menus and in battle, and as hard on the fifth Arena move as on the first.
 - Held in both skill slots (an older pick), it counts once: +20%, in quick battles and the Arena.
+- Your minions get it too, once a round: a Divine Protector hits as hard in the eighth round as in the first.
 
 ## Rank by rank
 

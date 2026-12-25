@@ -26,6 +26,7 @@ nav_icon: "assets/icons/skill/paladin/blessed-aim.webp"
 ## Checked in play
 
 - Your attacks get its attack rating bonus, in the menus and in battle: +25% at rank 1 (+215% at rank 20); a hit that would have missed lands.
+- Your minions' attacks get it too, in quick battles and in the Arena.
 
 ## Rank by rank
 

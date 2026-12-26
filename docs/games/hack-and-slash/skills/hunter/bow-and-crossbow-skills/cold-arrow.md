@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/hunter/cold-arrow.webp"
 - **Learn it from:** level 6 (your rank)
 - **Needs first:** no other skill
 - **Opens:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/ice-arrow.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Ice Arrow](ice-arrow.md)</span>, <span class="gi-m">![](../../../../../assets/icons/skill/hunter/guided-arrow.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Guided Arrow](guided-arrow.md)</span>
-- **Weapon:** [a bow](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a bow or a crossbow](../../../gear-and-crafting.md#weapons-that-skills-need)
 - **Mana:** 3 at rank 1, 3 at rank 20
 
 > In the game: Enchants an arrow: converts half of the arrow's physical damage to cold, adds cold damage and a chance to freeze your enemy.

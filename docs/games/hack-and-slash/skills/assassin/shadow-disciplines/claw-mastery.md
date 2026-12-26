@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/assassin/claw-mastery.webp"
 - **Learn it from:** level 1 (your rank)
 - **Needs first:** no other skill
 - **Opens:** <span class="gi-m">![](../../../../../assets/icons/skill/assassin/burst-of-speed.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Burst of Speed](burst-of-speed.md)</span>, <span class="gi-m">![](../../../../../assets/icons/skill/assassin/weapon-block.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Weapon Block](weapon-block.md)</span>
-- **Weapon:** [a claw](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a katar](../../../gear-and-crafting.md#weapons-that-skills-need)
 
 > In the game: Increase combat efficiency with claw-type weapons.
 

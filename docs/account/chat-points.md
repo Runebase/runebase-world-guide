@@ -35,7 +35,7 @@ A player banned from the bot earns no chat points (and so no prize or role from 
 
 ## Spam control
 
-From your **5th message within a minute** you get a warning; at the **8th** you're timed out for a day. Only the messages of the last minute count, by when you wrote them: a conversation at an ordinary pace, a message every 55 seconds say, is never warned (before the update your fifth message in a row was, when each came within a minute of the one before), nor are messages that reach the bot together after Discord kept them from it for a while. Admins are exempt.
+From your **5th message within a minute** you get a warning; at the **8th** you're timed out for a day. Only the messages of the last minute count, by when you wrote them: a conversation at an ordinary pace, a message every 55 seconds say, is never warned (before the update your fifth message in a row was, when each came within a minute of the one before), nor are messages that reach the bot together after Discord kept them from it for a while. What Discord posts itself in your name (you pinned a message, boosted the server, joined) doesn't count, only what you write. A server's admins can set other numbers. Admins are exempt.
 
 ## Tips
 

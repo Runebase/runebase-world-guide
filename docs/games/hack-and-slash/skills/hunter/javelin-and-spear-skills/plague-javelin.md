@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/hunter/plague-javelin.webp"
 - **Learn it from:** level 18 (your rank)
 - **Needs first:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/lightning-bolt.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Lightning Bolt](lightning-bolt.md)</span>
 - **Opens:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/lightning-fury.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Lightning Fury](lightning-fury.md)</span>
-- **Weapon:** [a javelin and a throwing weapon](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a javelin](../../../gear-and-crafting.md#weapons-that-skills-need)
 - **Mana:** 2 at rank 1, 40 at rank 20
 
 > In the game: Causes a thrown javelin to explode with poison damage on impact.

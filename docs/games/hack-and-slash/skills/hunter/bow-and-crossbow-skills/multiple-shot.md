@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/hunter/multiple-shot.webp"
 - **Learn it from:** level 6 (your rank)
 - **Needs first:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/magic-arrow.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Magic Arrow](magic-arrow.md)</span>
 - **Opens:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/guided-arrow.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Guided Arrow](guided-arrow.md)</span>
-- **Weapon:** [a bow](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a bow or a crossbow](../../../gear-and-crafting.md#weapons-that-skills-need)
 - **Mana:** 2 at rank 1, 2 at rank 20
 
 > In the game: Magically splits one arrow or bolt into many.

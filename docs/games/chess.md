@@ -90,13 +90,13 @@ While a game runs, both players' screens have **Resign** (on your turn and on yo
 
 - **3 minutes a move:** when your time is up, the bot plays a random legal move for you, and both screens say so ("Timed out! Random move made: …"), and so does a public game's board in the chess channel.
 - **12 minutes away** (no click of yours for 12 minutes) and you forfeit: your opponent wins, and both screens say so. Any click on your board starts your 12 minutes again, even one that lands the very moment they run out.
-- **Blitz:** your clock runs only during your turns. When it runs out you lose on time. A random move the 3-minute timer plays for you takes its time off your clock too, and your clock starts again from what's left at your next turn.
+- **Blitz:** your clock runs only during your turns. When it runs out you lose on time. A move that lands the very moment it runs out still counts, but leaves you no time: you lose as your next turn starts. A random move the 3-minute timer plays for you takes its time off your clock too, and your clock starts again from what's left at your next turn.
 
 Only your own moves count: when your move and the turn timer's random move land at the same moment, your move is played; a timer that fires as the game ends doesn't change the result.
 
 If the server's chess channel is changed or removed during your game, the game goes on: your screens, the moves and the timers work as usual, and a public game's board keeps following the game in the channel it was posted in (a new channel set meanwhile gets nothing); a challenge you cancel after the change is marked canceled where it was posted. (A new challenge needs a chess channel.) If a moderator deletes the challenge or the board, nothing else changes: you can still cancel the challenge, it still expires, and the game goes on, on your screens.
 
-**If the bot restarts during your game,** a restart never counts against you: the player to move gets a DM and **15 minutes** before any timer counts again (a blitz clock is paused through them). A challenge waiting at a restart expires once it's 5 minutes old.
+**If the bot restarts during your game,** a restart never counts against you: the player to move gets a DM and **15 minutes** before any timer counts again (a blitz clock is paused through them). A challenge waiting at a restart expires once it's 5 minutes old, and its message in the chess channel then says so.
 
 ### Your games and your history
 

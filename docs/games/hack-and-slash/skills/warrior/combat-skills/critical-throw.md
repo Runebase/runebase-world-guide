@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/warrior/critical-throw.webp"
 - **Learn it from:** level 24 (your rank)
 - **Needs first:** <span class="gi-m">![](../../../../../assets/icons/skill/warrior/double-throw.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Double Throw](double-throw.md)</span>
 - **Opens:** no other skill
-- **Weapon:** [a throwing weapon](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a throwing weapon or a javelin](../../../gear-and-crafting.md#weapons-that-skills-need)
 
 > In the game: Chance to critically hit enemies with throw weapons and attack rating increase
 

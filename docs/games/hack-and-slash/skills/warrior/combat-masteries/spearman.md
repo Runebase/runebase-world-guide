@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/warrior/spearman.webp"
 - **Learn it from:** level 6 (your rank)
 - **Needs first:** no other skill
 - **Opens:** no other skill
-- **Weapon:** [a spear or javelin](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a spear](../../../gear-and-crafting.md#weapons-that-skills-need)
 
 > In the game: Deal Extra damage with Spears
 

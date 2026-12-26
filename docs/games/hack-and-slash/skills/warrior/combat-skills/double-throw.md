@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/warrior/double-throw.webp"
 - **Learn it from:** level 12 (your rank)
 - **Needs first:** <span class="gi-m">![](../../../../../assets/icons/skill/warrior/double-swing.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Double Swing](double-swing.md)</span>
 - **Opens:** <span class="gi-m">![](../../../../../assets/icons/skill/warrior/critical-throw.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Critical Throw](critical-throw.md)</span>
-- **Weapon:** [a throwing weapon](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a throwing weapon or a javelin](../../../gear-and-crafting.md#weapons-that-skills-need)
 - **Mana:** 2 at rank 1, 2 at rank 20
 
 > In the game: Double Throw Weapon damage + damage increase

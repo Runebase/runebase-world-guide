@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/hunter/magic-arrow.webp"
 - **Learn it from:** level 1 (your rank)
 - **Needs first:** no other skill
 - **Opens:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/multiple-shot.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Multiple Shot](multiple-shot.md)</span>
-- **Weapon:** [a bow](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a bow or a crossbow](../../../gear-and-crafting.md#weapons-that-skills-need)
 - **Mana:** 2 at rank 1, 0 at rank 20
 
 > In the game: Attacks with a magical arrow or bolt.

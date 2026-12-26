@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/hunter/strafe.webp"
 - **Learn it from:** level 24 (your rank)
 - **Needs first:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/guided-arrow.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Guided Arrow](guided-arrow.md)</span>
 - **Opens:** no other skill
-- **Weapon:** [a bow](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a bow or a crossbow](../../../gear-and-crafting.md#weapons-that-skills-need)
 - **Mana:** 2 at rank 1, 2 at rank 20
 
 > In the game: Fires a volley of arrows at multiple targets.

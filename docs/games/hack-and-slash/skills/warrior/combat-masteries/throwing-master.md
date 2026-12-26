@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/warrior/throwing-master.webp"
 - **Learn it from:** level 6 (your rank)
 - **Needs first:** no other skill
 - **Opens:** no other skill
-- **Weapon:** [a throwing weapon](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a throwing weapon or a javelin](../../../gear-and-crafting.md#weapons-that-skills-need)
 
 > In the game: Deal Extra damage with Throwing Weapons
 

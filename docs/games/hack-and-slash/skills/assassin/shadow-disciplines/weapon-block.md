@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/assassin/weapon-block.webp"
 - **Learn it from:** level 12 (your rank)
 - **Needs first:** <span class="gi-m">![](../../../../../assets/icons/skill/assassin/claw-mastery.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Claw Mastery](claw-mastery.md)</span>
 - **Opens:** <span class="gi-m">![](../../../../../assets/icons/skill/assassin/shadow-warrior.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Shadow Warrior](shadow-warrior.md)</span>
-- **Weapon:** [a claw](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a katar in each hand](../../../gear-and-crafting.md#weapons-that-skills-need)
 
 > In the game: Allows an Assassin to Block when using two claw-type weapons.
 

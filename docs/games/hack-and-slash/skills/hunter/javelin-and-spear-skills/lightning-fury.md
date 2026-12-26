@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/hunter/lightning-fury.webp"
 - **Learn it from:** level 30 (your rank)
 - **Needs first:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/plague-javelin.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Plague Javelin](plague-javelin.md)</span>
 - **Opens:** no other skill
-- **Weapon:** [a javelin and a throwing weapon](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a javelin](../../../gear-and-crafting.md#weapons-that-skills-need)
 - **Mana:** 2 at rank 1, 40 at rank 20
 
 > In the game: a powerful thrown javelin that hits all enemies with lightning damage.

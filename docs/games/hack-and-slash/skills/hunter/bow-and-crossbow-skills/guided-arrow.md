@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/hunter/guided-arrow.webp"
 - **Learn it from:** level 18 (your rank)
 - **Needs first:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/cold-arrow.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Cold Arrow](cold-arrow.md)</span>, <span class="gi-m">![](../../../../../assets/icons/skill/hunter/multiple-shot.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Multiple Shot](multiple-shot.md)</span>
 - **Opens:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/strafe.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Strafe](strafe.md)</span>, <span class="gi-m">![](../../../../../assets/icons/skill/hunter/freezing-arrow.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Freezing Arrow](freezing-arrow.md)</span>
-- **Weapon:** [a bow](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a bow or a crossbow](../../../gear-and-crafting.md#weapons-that-skills-need)
 - **Mana:** 3 at rank 1, 9 at rank 20
 
 > In the game: Imbues an arrow with the ability to seek its nearest target.

@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/hunter/fire-arrow.webp"
 - **Learn it from:** level 1 (your rank)
 - **Needs first:** no other skill
 - **Opens:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/exploding-arrow.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Exploding Arrow](exploding-arrow.md)</span>
-- **Weapon:** [a bow](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a bow or a crossbow](../../../gear-and-crafting.md#weapons-that-skills-need)
 - **Mana:** 3 at rank 1, 3 at rank 20
 
 > In the game: Enchants an arrow with fire, allowing it to deal additional magic damage.

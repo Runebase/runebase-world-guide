@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/hunter/exploding-arrow.webp"
 - **Learn it from:** level 12 (your rank)
 - **Needs first:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/fire-arrow.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Fire Arrow](fire-arrow.md)</span>
 - **Opens:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/immolation-arrow.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Immolation Arrow](immolation-arrow.md)</span>
-- **Weapon:** [a bow](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a bow or a crossbow](../../../gear-and-crafting.md#weapons-that-skills-need)
 - **Mana:** 2 at rank 1, 2 at rank 20
 
 > In the game: Adds fire damage to normal arrows and explodes on impact.

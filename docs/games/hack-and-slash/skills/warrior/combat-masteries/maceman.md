@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/warrior/maceman.webp"
 - **Learn it from:** level 1 (your rank)
 - **Needs first:** no other skill
 - **Opens:** no other skill
-- **Weapon:** [a mace](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a mace, a scepter, a staff or a wand](../../../gear-and-crafting.md#weapons-that-skills-need)
 
 > In the game: Deal Extra damage with Maces
 

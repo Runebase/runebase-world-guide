@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/hunter/lightning-bolt.webp"
 - **Learn it from:** level 12 (your rank)
 - **Needs first:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/poison-javelin.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Poison Javelin](poison-javelin.md)</span>
 - **Opens:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/charged-strike.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Charged Strike](charged-strike.md)</span>, <span class="gi-m">![](../../../../../assets/icons/skill/hunter/plague-javelin.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Plague Javelin](plague-javelin.md)</span>
-- **Weapon:** [a javelin and a throwing weapon](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a javelin](../../../gear-and-crafting.md#weapons-that-skills-need)
 - **Mana:** 2 at rank 1, 40 at rank 20
 
 > In the game: Causes a thrown javelin to deal lightning damage.

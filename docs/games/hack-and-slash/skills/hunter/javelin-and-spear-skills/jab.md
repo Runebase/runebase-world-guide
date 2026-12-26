@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/hunter/jab.webp"
 - **Learn it from:** level 1 (your rank)
 - **Needs first:** no other skill
 - **Opens:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/power-strike.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Power Strike](power-strike.md)</span>, <span class="gi-m">![](../../../../../assets/icons/skill/hunter/impale.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Impale](impale.md)</span>
-- **Weapon:** [a javelin and a spear or javelin](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a spear or a javelin](../../../gear-and-crafting.md#weapons-that-skills-need)
 - **Mana:** 2 at rank 1, 40 at rank 20
 
 > In the game: Attack multiple times in succession, releasing a flurry of jabs.

@@ -63,7 +63,7 @@ You can't challenge yourself, a bot or someone who isn't in the server, and you 
 
 ### How a game ends
 
-The King escapes to a corner, the King is captured, the attackers ring in the King and every defender (encirclement), the King holds an exit fort, the side to move has no legal move, the same position comes a third time (a draw), a player resigns (**Resign**), or the player to move doesn't move within **15 minutes** (they lose). The game then leaves both lobbies.
+The King escapes to a corner, the King is captured, the attackers ring in the King and every defender (encirclement), the King holds an exit fort, the side to move has no legal move, the same position comes a third time (a draw), a player resigns (**Resign**), or the player to move doesn't move within **15 minutes** (they lose; a move that lands as the time runs out counts, and your opponent then has their own 15 minutes). The game then leaves both lobbies.
 
 **Resign** asks first, on your turn or your opponent's: **Cancel** brings your board back, **Yes, resign** ends the game at once as a loss for you, and both screens say so. **Yes, resign** clicked twice ends the game once (the second click's screen says the game is over), and a **Yes, resign** left from an earlier game never ends a newer one.
 

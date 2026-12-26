@@ -15,7 +15,7 @@ nav_icon: "assets/icons/skill/hunter/freezing-arrow.webp"
 - **Learn it from:** level 30 (your rank)
 - **Needs first:** <span class="gi-m">![](../../../../../assets/icons/skill/hunter/guided-arrow.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Guided Arrow](guided-arrow.md)</span>, <span class="gi-m">![](../../../../../assets/icons/skill/hunter/ice-arrow.webp){ .gi .gi-mention width="20" height="20" loading="lazy" }&nbsp;[Ice Arrow](ice-arrow.md)</span>
 - **Opens:** no other skill
-- **Weapon:** [a bow](../../../gear-and-crafting.md#weapons-that-skills-need)
+- **Weapon:** [a bow or a crossbow](../../../gear-and-crafting.md#weapons-that-skills-need)
 - **Mana:** 3 at rank 1, 3 at rank 20
 
 > In the game: Enchants an arrow to deliver cold damage that has a chance to freeze any monsters near the point of impact.
